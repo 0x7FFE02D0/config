@@ -687,11 +687,11 @@
       },
       "locked": {
         "dir": "packaging/nix",
-        "lastModified": 1785962636,
-        "narHash": "sha256-QwgKUCCDiZC7DCwW+Ir5UED0LG3dv/Q+4ACZa89Uw9w=",
+        "lastModified": 1796618178,
+        "narHash": "sha256-CrDq6OMYRrGMt1Txv9PXJplWqP8bTzIViajQ3AFdnPw=",
         "owner": "Open-Wine-Components",
         "repo": "umu-launcher",
-        "rev": "e2b203a1fdd2af9f35166f5713cb3f85d72587e2",
+        "rev": "aa001bb37980c65f0e3843c789f75009227c011b",
         "type": "github"
       },
       "original": {
