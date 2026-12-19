@@ -30,11 +30,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797590712,
-        "narHash": "sha256-t00fbonEwi6XMRqDKlvUOjzBsOFTLblAz6/o2AWqzeo=",
+        "lastModified": 1797630028,
+        "narHash": "sha256-wo+jrbr62xZ2ErpTcnNWGmt5VfLJR+nL6xMOzJf0YH8=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "3784590806602116df3db2933e8c31978c93afa6",
+        "rev": "1de996c75bcd30051449acc700a937b11b0d8813",
         "type": "github"
       },
       "original": {
