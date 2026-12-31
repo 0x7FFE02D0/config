@@ -30,11 +30,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798633159,
-        "narHash": "sha256-IUqgHlrzeO5IzY/u73JoOT8AkUj+jbrwayrZkoXFT50=",
+        "lastModified": 1798708142,
+        "narHash": "sha256-bco3lNGUK1QXTMKp25WgQCyylW1N0PPC7MzSyyvlUTw=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "924241fd496d1ba3b69a2222d9072b83d194786d",
+        "rev": "b62014cdb04e69d98f687e775753ca0673d0f73a",
         "type": "github"
       },
       "original": {
@@ -249,11 +249,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798600324,
-        "narHash": "sha256-vrKkGYfUm3oPQJMbPNaSaJgMY5vc8FnmfkAmEY7L2Bc=",
+        "lastModified": 1798625128,
+        "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "8f0de8fd48aba2406b21f8b00e989374415726c8",
+        "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
         "type": "github"
       },
       "original": {
