@@ -72,7 +72,7 @@ jobs:
         with:
           extra-conf: ${{ env.nix-conf }}
 
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: nix-community
           extraPullNames: nix-community
@@ -96,7 +96,7 @@ jobs:
         with:
           extra-conf: ${{ env.nix-conf }}
 
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: "0x7ffe02d0"
           extraPullNames: nix-community
